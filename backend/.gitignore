@@ -1,0 +1,50 @@
+# Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables and secrets
+*.env
+.env.*
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.sublime-workspace
+*.sublime-project
+
+# DB files
+*.db
+*.pdf
+*.jpg
+*.png
+
+# Log files
+*.log
+
+# Uvicorn reload file
+reload.*
+
+# Test and coverage reports
+htmlcov/
+.coverage
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# Build and distribution folders
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# FastAPI static and media folders (if used)
+static/
+media/

@@ -1,0 +1,14 @@
+# Requirements for the backend application
+uvicorn
+colorama
+fastapi
+pymongo
+python-dotenv
+requests
+argon2-cffi
+PyJWT
+langchain
+langchain_community
+pydantic[email]
+python-multipart
+google
